@@ -28,7 +28,7 @@
 
 ### 🛠️ Tech Stack
 
-`Python` · `AI Prompt Engineering` · `HTML Interactive Prototypes (Cursor)` · `A/B Testing` · `Discord Bot` · `数据看板设计` · `跨境结算系统设计`
+`Python` · `AI Prompt Engineering` · `AI Workflow / Bot Automation` · `HTML Interactive Prototypes (Cursor)` · `A/B Testing` · `数据看板设计` · `跨境结算系统设计`
 
 ---
 
